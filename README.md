@@ -1,6 +1,5 @@
 
-### 👋🏻 Hi there
-### This is Nikhil, a curious developer!
+### 👋🏻 Hey, I'm Nikhil!
 
 [![Github](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/NikhilKalloli)
 [![Linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nikhilkalloli)
@@ -11,8 +10,7 @@
 [![GitLab](https://img.shields.io/badge/GitLab-330F63?style=for-the-badge&logo=gitlab&logoColor=white)](https://gitlab.com/nikhilkalloli.dev)
 
 
-### 🌱 Welcome to my Github page ! 
-A little bit of what I've been up to:
+### 🌱 What I've been up to lately
 
 - Giving AI agents trust issues at [Armor1 AI](https://armor1.ai), where I work on **agent security, sandboxing and runtime protection**.
 - Got tired of sponsored links and AI slop, so I built [Insights.surf](https://insights.surf). Apparently **100+ people** felt the same way.
@@ -23,4 +21,3 @@ I'm particularly interested in **AI security, systems engineering, developer too
 💙 **Opensource**
 
 ![](https://komarev.com/ghpvc/?username=NikhilKalloli&color=brightgreen)
-</div>
