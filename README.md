@@ -20,7 +20,7 @@ A little bit of what I've been up to:
 
 I'm particularly interested in **AI security, systems engineering, developer tools** and the occasional rabbit hole.
 
-<br><br>
+💙 **Opensource**
 
 ![](https://komarev.com/ghpvc/?username=NikhilKalloli&color=brightgreen)
 </div>
