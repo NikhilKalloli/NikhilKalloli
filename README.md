@@ -12,137 +12,14 @@
 
 
 ### 🌱 Welcome to my Github page ! 
-Imma prefinal year student at [**MSRIT, Banglore**](https://www.linkedin.com/school/m.s.-ramaiah-institute-of-technology/) studying Computer Science and Engineering.
-Currently learning to build scalable Backend for Systems.
-I am interested in **Machine Learning/Deep Learning**, **Back-end Web Technologies**.
-I aspire to design, research, collaborate, code, create, learn, unlearn, negotiate, & manage.
-Finding realtions between Technology and Humanity is so fascinating.
+A little bit of what I've been up to:
 
-# 💻 My favourite tools and technologies
-<div style="display: flex; align-items: flex-start; align: center">
-<table align="center">
-  <tr>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=react" width="48" height="48" alt="react"/>
-      <br>React
-    </td>
-    <td align="center" width="96">
-      <a href="#macropower-tech">
-         <img src="https://skillicons.dev/icons?i=py" width="48" height="48" alt="python"/>
-      </a>
-      <br>Python
-    </td>
-    <td align="center" width="96">
-         <img src="https://skillicons.dev/icons?i=js" width="48" height="48" alt="js"/>
-      <br>JavaScript
-    </td>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=cpp" width="48" height="48" alt="cpp"/>
-      <br>C++
-    </td>
-    <td align="center" width="96">
-       <img src="https://skillicons.dev/icons?i=gcp" width="48" height="48" alt="gcp"/>
-      <br>GCP
-    </td>
-    <td align="center" width="96">
-       <img src="https://skillicons.dev/icons?i=mysql" width="48" height="48" alt="mysql"/>
-      <br>MySQL
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=ts" width="48" height="48" alt="ts"/>
-      <br>TypeScript
-    </td>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=java" width="48" height="48" alt="java"/>
-      <br>JAVA
-    </td>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=fastapi" width="50" height="50" alt="fastapi" />
-      <br>FastAPI
-    </td>
-  
-  </tr>
-  <tr>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=c" width="48" height="48" alt="C"/>
-      <br>C
-    </td>
-    <td align="center" width="96">
-          <img src="https://skillicons.dev/icons?i=github" width="48" height="48" alt="github"/>
-      <br>Github
-    </td>
-    <td align="center" width="96"> 
-        <img src="https://user-images.githubusercontent.com/25181517/192108372-f71d70ac-7ae6-4c0d-8395-51d8870c2ef0.png" width="48" height="48" alt="Git" />
-      <br>Git
-    </td>
-    <td align="center"  width="96">
-        <img src="https://skillicons.dev/icons?i=bash" width="48" height="48" alt="Bash" />
-      <br>Bash
-    </td>
-    <td align="center"  width="96">
-        <img src="https://skillicons.dev/icons?i=html" width="48" height="48" alt="HTML5" />
-      <br>HTML5
-    </td>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=css" width="48" height="48" alt="css" />
-      <br>CSS
-    </td>
-    <td align="center"  width="96">
-        <img src="https://skillicons.dev/icons?i=bootstrap" width="48" height="48" alt="bootstrap" />
-      <br>Bootstrap
-    </td>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=tailwind" width="48" height="48" alt="tailwind" />
-      <br>Tailwind
-    </td>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=jquery" width="48" height="48" alt="jQuery" />
-      <br>jQuery
-    </td>
-  </tr>
- <tr>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=mongodb" width="48" height="48" alt="MongoDB" />
-      <br>MongoDB
-    </td>
-        <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=nodejs" width="48" height="48" alt="Nodejs" />
-      <br>Nodejs
-      </td>
-      </td>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=express" width="48" height="48" alt="Express" />
-      <br>Express
-    </td>
-            <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=vscode" width="48" height="48" alt="VsCode" />
-      <br>VsCode
-    </td>
-              <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=flask" width="48" height="48" alt="Flask" />
-      <br>Flask
-    </td>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=linux" width="48" height="48" alt="linux" />
-      <br>Linux
-    </td>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=postman" width="48" height="48" alt="Postman" />
-      <br>Postman
-    </td>
-    <td align="center" width="96">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original-wordmark.svg" width="48" height="48" alt="Jupyter"/>
-      <br>Jupyter
-    </td>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=postgres" width="48" height="48" alt="PostgreSQL" />
-      <br>PostgreSQL
-    </td>
- </tr>
+- Giving AI agents trust issues at [Armor1 AI](https://armor1.ai), where I work on **agent security, sandboxing and runtime protection**.
+- Got tired of sponsored links and AI slop, so I built [Insights.surf](https://insights.surf). Apparently **100+ people** felt the same way.
+- Spent a summer at **DenseLayerAI** building PodiumAI, a search engine for technical research.
 
+I'm particularly interested in **AI security, systems engineering, developer tools** and the occasional rabbit hole.
 
- 
-</table>
 <br><br>
 
 ![](https://komarev.com/ghpvc/?username=NikhilKalloli&color=brightgreen)
